@@ -1,8 +1,8 @@
 ﻿namespace MauiAppLogin1
 {
-    public partial class AppShell : Shell
+    public partial class Login : Shell
     {
-        public AppShell()
+        public Login()
         {
             InitializeComponent();
         }
